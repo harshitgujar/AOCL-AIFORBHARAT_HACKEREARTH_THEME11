@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALCO — Agentic Legal Compliance Orchestrator</title>
+    <meta name="description" content="AI-powered court judgment analysis with human-verified compliance dashboard for government use.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/static/css/styles.css?v=1.0.4">
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <div class="logo-icon"><i class="fas fa-balance-scale"></i></div>
+                <div class="logo-text">
+                    <span class="logo-name">ALCO</span>
+                    <span class="logo-sub">Legal Compliance</span>
+                </div>
+            </div>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#" class="nav-item active" data-view="upload" id="nav-upload">
+                <i class="fas fa-cloud-upload-alt"></i><span>Upload & Process</span>
+            </a>
+            <a href="#" class="nav-item" data-view="cases" id="nav-cases">
+                <i class="fas fa-folder-open"></i><span>Pending Review</span>
+                <span class="badge" id="pending-badge" style="display:none">0</span>
+            </a>
+            <a href="#" class="nav-item" data-view="dashboard" id="nav-dashboard">
+                <i class="fas fa-chart-line"></i><span>Dashboard</span>
+            </a>
+            <a href="#" class="nav-item" data-view="audit" id="nav-audit">
+                <i class="fas fa-clipboard-list"></i><span>Audit & Compliance</span>
+            </a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="ai-status" id="ai-mode-toggle" style="cursor:pointer;" title="Click to switch inference mode">
+                <span class="ai-dot {{ 'active' if ai_enabled else 'inactive' }}" id="ai-dot"></span>
+                <span id="residency-mode">Hybrid Mode</span>
+                <i class="fas fa-exchange-alt" style="margin-left:auto; font-size:0.7rem; opacity:0.5;" id="mode-switch-icon"></i>
+            </div>
+            <div class="ai-mode-selector" id="ai-mode-selector" style="display:none; margin-top:0.5rem;">
+                <button class="btn btn-xs" style="width:100%; margin-bottom:4px; text-align:left;" onclick="switchInferenceMode('cloud')">
+                    <i class="fas fa-cloud" style="width:16px;"></i> Cloud (Gemini API)
+                </button>
+                <button class="btn btn-xs" style="width:100%; margin-bottom:4px; text-align:left;" onclick="switchInferenceMode('local')">
+                    <i class="fas fa-server" style="width:16px;"></i> Local (Ollama)
+                </button>
+                <button class="btn btn-xs" style="width:100%; text-align:left;" onclick="switchInferenceMode('hybrid')">
+                    <i class="fas fa-random" style="width:16px;"></i> Hybrid (Auto)
+                </button>
+            </div>
+            <div class="dpdp-badge">
+                <i class="fas fa-shield-alt"></i> DPDP Compliant
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+        <!-- ─── UPLOAD VIEW ──────────────────────────────────── -->
+        <section class="view active" id="view-upload">
+            <div class="view-header">
+                <h1><i class="fas fa-cloud-upload-alt"></i> Upload Court Judgment</h1>
+                <p class="view-subtitle">Upload a court judgment PDF to extract key information and generate an action plan</p>
+            </div>
+            <div class="upload-area" id="upload-area">
+                <div class="upload-content">
+                    <div class="upload-icon"><i class="fas fa-file-pdf"></i></div>
+                    <h3>Drag & Drop PDF Here</h3>
+                    <p>or click to browse files</p>
+                    <p class="upload-hint">Supports digital and scanned PDFs up to 50MB</p>
+                    <input type="file" id="pdf-input" accept=".pdf" hidden>
+                </div>
+            </div>
+            <div class="processing-status" id="processing-status" style="display:none">
+                <div class="spinner"></div>
+                <h3 id="processing-text">Processing PDF...</h3>
+                <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+                <p id="processing-detail">Extracting text from document</p>
+            </div>
+            <div class="upload-result" id="upload-result" style="display:none"></div>
+        </section>
+
+        <!-- ─── CASES / REVIEW VIEW ─────────────────────────── -->
+        <section class="view" id="view-cases">
+            <div class="view-header">
+                <h1><i class="fas fa-folder-open"></i> Cases Pending Review</h1>
+                <p class="view-subtitle">Review AI-extracted data and verify before approving</p>
+            </div>
+            <div class="cases-list" id="cases-list"></div>
+        </section>
+
+        <!-- ─── CASE REVIEW DETAIL ──────────────────────────── -->
+        <section class="view" id="view-review">
+            <div class="review-header" id="review-header">
+                <button class="btn btn-ghost" onclick="showView('cases')"><i class="fas fa-arrow-left"></i> Back</button>
+                <div class="review-title">
+                    <h1 id="review-case-title">Case Review</h1>
+                    <span class="case-badge" id="review-case-number"></span>
+                </div>
+                <div class="review-actions">
+                    <button class="btn btn-success" onclick="approveAllItems()"><i class="fas fa-check-double"></i> Approve All</button>
+                    <button class="btn btn-primary" onclick="finalizeCase()"><i class="fas fa-gavel"></i> Finalize</button>
+                </div>
+            </div>
+            <div class="review-layout">
+                <div class="review-left">
+                    <div class="review-tabs">
+                        <button class="tab active" data-tab="extractions" onclick="switchReviewTab('extractions')">
+                            <i class="fas fa-search"></i> Extractions
+                        </button>
+                        <button class="tab" data-tab="action-plan" onclick="switchReviewTab('action-plan')">
+                            <i class="fas fa-tasks"></i> Action Plan
+                        </button>
+                        <button class="tab" data-tab="form-d" onclick="switchReviewTab('form-d'); loadFormD(currentCaseId);">
+                            <i class="fas fa-file-signature"></i> Form-D ATR
+                        </button>
+                    </div>
+                    <div class="tab-content active" id="tab-extractions"></div>
+                    <div class="tab-content" id="tab-action-plan"></div>
+                    <div class="tab-content" id="tab-form-d" style="background:#f5f5f7; padding:1.5rem; border-radius:8px; font-family:monospace; white-space:pre-wrap; font-size:0.9rem; color:#1e293b; overflow-y:auto;">
+                        <div class="spinner"></div> Loading Form-D...
+                    </div>
+                </div>
+                <div class="review-right">
+                    <div class="pdf-viewer-header">
+                        <span><i class="fas fa-file-pdf"></i> Source Document</span>
+                        <div class="pdf-controls">
+                            <button class="btn btn-sm" onclick="prevPage()"><i class="fas fa-chevron-left"></i></button>
+                            <span id="pdf-page-info">Page 1</span>
+                            <button class="btn btn-sm" onclick="nextPage()"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                    <div class="pdf-viewer" id="pdf-viewer" style="position:relative;">
+                        <img id="pdf-page-img" alt="PDF Page" style="width:100%; display:block;" />
+                        <div id="pdf-bbox-overlay" style="position:absolute; border:2px solid #3b82f6; background:rgba(59,130,246,0.3); display:none; pointer-events:none; border-radius:4px;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ─── DASHBOARD VIEW ───────────────────────────────── -->
+        <section class="view" id="view-dashboard">
+            <div class="view-header">
+                <h1><i class="fas fa-chart-line"></i> Compliance Dashboard</h1>
+                <p class="view-subtitle">Verified action plans and compliance overview — trusted data only</p>
+            </div>
+            <div class="stats-grid" id="stats-grid"></div>
+            <div class="dashboard-controls">
+                <div class="filter-group">
+                    <label><i class="fas fa-building"></i> Department</label>
+                    <select id="dept-filter" onchange="loadDashboard()">
+                        <option value="">All Departments</option>
+                    </select>
+                </div>
+            </div>
+            <div class="dashboard-table-wrap">
+                <table class="data-table" id="dashboard-table">
+                    <thead>
+                        <tr>
+                            <th>Priority</th>
+                            <th>Case</th>
+                            <th>Action Required</th>
+                            <th>Department</th>
+                            <th>Deadline</th>
+                            <th>Type</th>
+                        </tr>
+                    </thead>
+                    <tbody id="dashboard-tbody"></tbody>
+                </table>
+                <div class="empty-state" id="dashboard-empty" style="display:none">
+                    <i class="fas fa-inbox"></i>
+                    <p>No approved action plans yet. Review and approve cases first.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ─── AUDIT TRAIL VIEW ─────────────────────────────── -->
+        <section class="view" id="view-audit">
+            <div class="view-header">
+                <h1><i class="fas fa-clipboard-list"></i> Audit & Compliance</h1>
+                <p class="view-subtitle">Records of verification actions and PII access logs for DPDP Act Section 16 compliance</p>
+            </div>
+            
+            <div class="review-tabs" style="margin-bottom: 1.5rem;">
+                <button class="tab active" data-audit-tab="verification" onclick="switchAuditTab('verification')">
+                    <i class="fas fa-user-check"></i> Verification Logs
+                </button>
+                <button class="tab" data-audit-tab="pii" onclick="switchAuditTab('pii')">
+                    <i class="fas fa-user-shield"></i> PII Access Logs
+                </button>
+            </div>
+
+            <div id="audit-verification-content" class="audit-tab-content active">
+                <div class="dashboard-table-wrap">
+                    <table class="data-table" id="audit-table">
+                        <thead>
+                            <tr>
+                                <th>Timestamp</th>
+                                <th>Case ID</th>
+                                <th>Entity</th>
+                                <th>Action</th>
+                                <th>Field</th>
+                                <th>Reviewer</th>
+                                <th>Details</th>
+                            </tr>
+                        </thead>
+                        <tbody id="audit-tbody"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div id="audit-pii-content" class="audit-tab-content">
+                <div class="dashboard-table-wrap">
+                    <table class="data-table" id="pii-audit-table">
+                        <thead>
+                            <tr>
+                                <th>Timestamp</th>
+                                <th>Case ID</th>
+                                <th>Accessor</th>
+                                <th>Field Name</th>
+                                <th>Access Type</th>
+                                <th>IP Address</th>
+                                <th>Purpose</th>
+                            </tr>
+                        </thead>
+                        <tbody id="pii-audit-tbody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Edit Modal -->
+    <div class="modal-overlay" id="edit-modal" style="display:none">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 id="modal-title">Edit Item</h3>
+                <button class="btn btn-ghost" onclick="closeModal()"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body" id="modal-body"></div>
+            <div class="modal-footer">
+                <button class="btn btn-ghost" onclick="closeModal()">Cancel</button>
+                <button class="btn btn-primary" id="modal-save" onclick="saveModalEdit()">Save Changes</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script>
+        // Inject token from backend
+        window.ALCO_REVIEWER_TOKEN = "{{ reviewer_token }}";
+    </script>
+    <script src="/static/js/app.js?v=1.0.4"></script>
+</body>
+</html>
