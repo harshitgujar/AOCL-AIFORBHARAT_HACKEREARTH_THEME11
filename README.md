@@ -42,6 +42,9 @@ This project is pre-configured for Vercel deployment using the included `vercel.
    - `GEMINI_API_KEY`: Your Google AI Studio API key.
    - `REVIEWER_TOKEN`: A secure token for administrative access.
    - `ALCO_DEPLOY_MODE`: `cloud`
+   
+> [!NOTE]
+> Since Vercel uses ephemeral storage, the SQLite database (`/tmp/alco.db`) will reset on every cold start. This is suitable for demonstrations, but for production persistence, consider connecting to an external database (e.g., Neon Postgres or Supabase).
 
 ---
 *Created for Judicial Demonstration and Production-Grade Legal Compliance.*
