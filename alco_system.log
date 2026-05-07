@@ -866,3 +866,156 @@
 2026-05-07 23:36:05,052 - werkzeug - INFO - 127.0.0.1 - - [07/May/2026 23:36:05] "GET /api/pdf/34/page/1?t=1778177164318 HTTP/1.1" 200 -
 2026-05-07 23:36:08,812 - werkzeug - INFO - 127.0.0.1 - - [07/May/2026 23:36:08] "GET /api/pdf/34/page/1?t=1778177168502 HTTP/1.1" 200 -
 2026-05-07 23:36:11,511 - werkzeug - INFO - 127.0.0.1 - - [07/May/2026 23:36:11] "GET /api/pdf/34/page/2?t=1778177171260 HTTP/1.1" 200 -
+2026-05-07 23:42:00,792 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.git.zip', reloading
+2026-05-07 23:42:01,561 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\ai_engine.py', reloading
+2026-05-07 23:42:06,018 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-05-07 23:42:12,828 - werkzeug - WARNING -  * Debugger is active!
+2026-05-07 23:42:12,952 - werkzeug - INFO -  * Debugger PIN: 111-062-328
+2026-05-07 23:42:14,338 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\google\\rpc\\code_pb2.py', reloading
+2026-05-07 23:42:14,451 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\google\\rpc\\context\\attribute_context_pb2.py', reloading
+2026-05-07 23:42:14,562 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\google\\rpc\\context\\audit_context_pb2.py', reloading
+2026-05-07 23:42:14,674 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\google\\rpc\\error_details_pb2.py', reloading
+2026-05-07 23:42:14,750 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\google\\rpc\\http_pb2.py', reloading
+2026-05-07 23:42:15,413 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-05-07 23:42:22,334 - werkzeug - WARNING -  * Debugger is active!
+2026-05-07 23:42:22,343 - werkzeug - INFO -  * Debugger PIN: 111-062-328
+2026-05-07 23:42:22,475 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\compiler.py', reloading
+2026-05-07 23:42:22,512 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\constants.py', reloading
+2026-05-07 23:42:22,533 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\debug.py', reloading
+2026-05-07 23:42:22,565 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\defaults.py', reloading
+2026-05-07 23:42:22,589 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\environment.py', reloading
+2026-05-07 23:42:22,630 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\exceptions.py', reloading
+2026-05-07 23:42:22,665 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\ext.py', reloading
+2026-05-07 23:42:22,704 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\filters.py', reloading
+2026-05-07 23:42:22,745 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\idtracking.py', reloading
+2026-05-07 23:42:22,771 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\lexer.py', reloading
+2026-05-07 23:42:22,806 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\loaders.py', reloading
+2026-05-07 23:42:22,841 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\meta.py', reloading
+2026-05-07 23:42:22,877 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\nativetypes.py', reloading
+2026-05-07 23:42:22,915 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\nodes.py', reloading
+2026-05-07 23:42:22,948 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\optimizer.py', reloading
+2026-05-07 23:42:22,954 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\parser.py', reloading
+2026-05-07 23:42:22,989 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\runtime.py', reloading
+2026-05-07 23:42:23,025 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\sandbox.py', reloading
+2026-05-07 23:42:23,059 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\tests.py', reloading
+2026-05-07 23:42:23,093 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\utils.py', reloading
+2026-05-07 23:42:23,141 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\visitor.py', reloading
+2026-05-07 23:42:23,174 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\_identifier.py', reloading
+2026-05-07 23:42:23,196 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\jinja2\\__init__.py', reloading
+2026-05-07 23:42:24,040 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-05-07 23:42:32,286 - werkzeug - WARNING -  * Debugger is active!
+2026-05-07 23:42:32,295 - werkzeug - INFO -  * Debugger PIN: 111-062-328
+2026-05-07 23:42:32,384 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\distributions\\wheel.py', reloading
+2026-05-07 23:42:32,403 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\distributions\\__init__.py', reloading
+2026-05-07 23:42:32,518 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\exceptions.py', reloading
+2026-05-07 23:42:32,555 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\index\\collector.py', reloading
+2026-05-07 23:42:32,591 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\index\\package_finder.py', reloading
+2026-05-07 23:42:32,623 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\index\\sources.py', reloading
+2026-05-07 23:42:32,653 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\index\\__init__.py', reloading
+2026-05-07 23:42:32,755 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\locations\\base.py', reloading
+2026-05-07 23:42:32,782 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\locations\\_distutils.py', reloading
+2026-05-07 23:42:32,813 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\locations\\_sysconfig.py', reloading
+2026-05-07 23:42:32,841 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\locations\\__init__.py', reloading
+2026-05-07 23:42:32,954 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\main.py', reloading
+2026-05-07 23:42:32,978 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\metadata\\base.py', reloading
+2026-05-07 23:42:33,017 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\metadata\\importlib\\_compat.py', reloading
+2026-05-07 23:42:33,044 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\metadata\\importlib\\_dists.py', reloading
+2026-05-07 23:42:33,074 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\metadata\\importlib\\_envs.py', reloading
+2026-05-07 23:42:33,104 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\metadata\\importlib\\__init__.py', reloading
+2026-05-07 23:42:33,213 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\metadata\\pkg_resources.py', reloading
+2026-05-07 23:42:33,238 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\metadata\\_json.py', reloading
+2026-05-07 23:42:33,274 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\metadata\\__init__.py', reloading
+2026-05-07 23:42:33,368 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\models\\candidate.py', reloading
+2026-05-07 23:42:33,390 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_internal\\models\\direct_url.py', reloading
+2026-05-07 23:42:33,952 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-05-07 23:42:40,626 - werkzeug - WARNING -  * Debugger is active!
+2026-05-07 23:42:40,639 - werkzeug - INFO -  * Debugger PIN: 111-062-328
+2026-05-07 23:42:40,728 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\idna\\__init__.py', reloading
+2026-05-07 23:42:40,941 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\msgpack\\exceptions.py', reloading
+2026-05-07 23:42:40,965 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\msgpack\\ext.py', reloading
+2026-05-07 23:42:40,998 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\msgpack\\fallback.py', reloading
+2026-05-07 23:42:41,037 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\msgpack\\__init__.py', reloading
+2026-05-07 23:42:41,150 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\packaging\\dependency_groups.py', reloading
+2026-05-07 23:42:41,156 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\packaging\\direct_url.py', reloading
+2026-05-07 23:42:41,205 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\packaging\\errors.py', reloading
+2026-05-07 23:42:41,282 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\packaging\\licenses\\_spdx.py', reloading
+2026-05-07 23:42:41,319 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\packaging\\licenses\\__init__.py', reloading
+2026-05-07 23:42:41,393 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\packaging\\markers.py', reloading
+2026-05-07 23:42:41,427 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\packaging\\metadata.py', reloading
+2026-05-07 23:42:41,464 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\packaging\\pylock.py', reloading
+2026-05-07 23:42:41,504 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\packaging\\requirements.py', reloading
+2026-05-07 23:42:41,508 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\packaging\\specifiers.py', reloading
+2026-05-07 23:42:41,545 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\packaging\\tags.py', reloading
+2026-05-07 23:42:41,581 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\packaging\\utils.py', reloading
+2026-05-07 23:42:41,617 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\packaging\\version.py', reloading
+2026-05-07 23:42:41,655 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\packaging\\_elffile.py', reloading
+2026-05-07 23:42:41,687 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\packaging\\_manylinux.py', reloading
+2026-05-07 23:42:41,720 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\packaging\\_musllinux.py', reloading
+2026-05-07 23:42:42,354 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-05-07 23:42:49,253 - werkzeug - WARNING -  * Debugger is active!
+2026-05-07 23:42:49,262 - werkzeug - INFO -  * Debugger PIN: 111-062-328
+2026-05-07 23:42:50,754 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\tomli\\_parser.py', reloading
+2026-05-07 23:42:50,787 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\tomli\\_re.py', reloading
+2026-05-07 23:42:50,813 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\tomli\\_types.py', reloading
+2026-05-07 23:42:50,835 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\tomli\\__init__.py', reloading
+2026-05-07 23:42:50,944 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\tomli_w\\_writer.py', reloading
+2026-05-07 23:42:50,973 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\tomli_w\\__init__.py', reloading
+2026-05-07 23:42:51,053 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\truststore\\_api.py', reloading
+2026-05-07 23:42:51,086 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\truststore\\_macos.py', reloading
+2026-05-07 23:42:51,124 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\truststore\\_openssl.py', reloading
+2026-05-07 23:42:51,153 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\truststore\\_ssl_constants.py', reloading
+2026-05-07 23:42:51,184 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\truststore\\_windows.py', reloading
+2026-05-07 23:42:51,213 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\truststore\\__init__.py', reloading
+2026-05-07 23:42:51,353 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\urllib3\\connection.py', reloading
+2026-05-07 23:42:51,402 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pip\\_vendor\\urllib3\\connectionpool.py', reloading
+2026-05-07 23:42:51,981 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-05-07 23:42:58,771 - werkzeug - WARNING -  * Debugger is active!
+2026-05-07 23:42:58,778 - werkzeug - INFO -  * Debugger PIN: 111-062-328
+2026-05-07 23:42:58,870 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc5652.py', reloading
+2026-05-07 23:42:58,903 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc5697.py', reloading
+2026-05-07 23:42:58,930 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc5751.py', reloading
+2026-05-07 23:42:58,959 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc5752.py', reloading
+2026-05-07 23:42:58,989 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc5753.py', reloading
+2026-05-07 23:42:59,019 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc5755.py', reloading
+2026-05-07 23:42:59,053 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc5913.py', reloading
+2026-05-07 23:42:59,091 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc5914.py', reloading
+2026-05-07 23:42:59,125 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc5915.py', reloading
+2026-05-07 23:42:59,153 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc5916.py', reloading
+2026-05-07 23:42:59,176 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc5917.py', reloading
+2026-05-07 23:42:59,211 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc5924.py', reloading
+2026-05-07 23:42:59,238 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc5934.py', reloading
+2026-05-07 23:42:59,269 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc5940.py', reloading
+2026-05-07 23:42:59,297 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc5958.py', reloading
+2026-05-07 23:42:59,332 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc5990.py', reloading
+2026-05-07 23:42:59,371 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc6010.py', reloading
+2026-05-07 23:42:59,408 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc6019.py', reloading
+2026-05-07 23:42:59,438 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc6031.py', reloading
+2026-05-07 23:42:59,476 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc6032.py', reloading
+2026-05-07 23:42:59,501 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc6120.py', reloading
+2026-05-07 23:42:59,529 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc6170.py', reloading
+2026-05-07 23:42:59,559 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc6187.py', reloading
+2026-05-07 23:42:59,587 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc6210.py', reloading
+2026-05-07 23:42:59,620 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc6211.py', reloading
+2026-05-07 23:42:59,655 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc6402.py', reloading
+2026-05-07 23:42:59,699 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc6482.py', reloading
+2026-05-07 23:42:59,737 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc6486.py', reloading
+2026-05-07 23:42:59,767 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc6487.py', reloading
+2026-05-07 23:42:59,795 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc6664.py', reloading
+2026-05-07 23:42:59,834 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc6955.py', reloading
+2026-05-07 23:42:59,859 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc6960.py', reloading
+2026-05-07 23:42:59,886 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pyasn1_modules\\rfc7030.py', reloading
+2026-05-07 23:43:00,808 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-05-07 23:43:09,139 - werkzeug - WARNING -  * Debugger is active!
+2026-05-07 23:43:09,157 - werkzeug - INFO -  * Debugger PIN: 111-062-328
+2026-05-07 23:43:11,581 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pymupdf\\pymupdf.py', reloading
+2026-05-07 23:43:11,626 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pymupdf\\table.py', reloading
+2026-05-07 23:43:11,677 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pymupdf\\utils.py', reloading
+2026-05-07 23:43:11,765 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pymupdf\\_apply_pages.py', reloading
+2026-05-07 23:43:11,800 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\pymupdf\\_build.py', reloading
+2026-05-07 23:43:12,895 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-05-07 23:43:20,456 - werkzeug - WARNING -  * Debugger is active!
+2026-05-07 23:43:20,463 - werkzeug - INFO -  * Debugger PIN: 111-062-328
+2026-05-07 23:43:20,568 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Amaan Ahmed\\OneDrive\\Desktop\\Python\\alcofinal 4\\alcofinal\\.venv\\Lib\\site-packages\\tqdm\\__main__.py', reloading
+2026-05-07 23:43:22,299 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-05-07 23:43:29,670 - werkzeug - WARNING -  * Debugger is active!
+2026-05-07 23:43:29,679 - werkzeug - INFO -  * Debugger PIN: 111-062-328

@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+.venv/
+.env
+alco_system.log
+database/alco.db
+database/cache/
+uploads/
+*.pyc
