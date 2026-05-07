@@ -12,9 +12,15 @@ from security import PIIEncryptor
 # Preferred path from .env, fallback to local database directory
 _BASE_DIR = os.path.dirname(__file__)
 DB_PATH = os.environ.get("ALCO_DB_PATH")
+
+# Vercel Support: Use /tmp for SQLite since the rest of the filesystem is read-only
+if os.environ.get("VERCEL"):
+    DB_PATH = "/tmp/alco.db"
+    print(f"Vercel detected. Using database path: {DB_PATH}")
+
 if not DB_PATH:
     DB_PATH = os.path.join(_BASE_DIR, "database", "alco.db")
-elif not os.path.isabs(DB_PATH):
+elif not os.path.isabs(DB_PATH) and not os.environ.get("VERCEL"):
     DB_PATH = os.path.join(_BASE_DIR, DB_PATH)
 
 

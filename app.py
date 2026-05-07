@@ -32,9 +32,18 @@ app.config["MAX_CONTENT_LENGTH"] = 50 * 1024 * 1024  # 50MB max
 
 _BASE_DIR = os.path.dirname(__file__)
 UPLOAD_FOLDER = os.environ.get("ALCO_UPLOAD_FOLDER")
+
+# Vercel Support: Use /tmp for uploads and logs
+if os.environ.get("VERCEL"):
+    UPLOAD_FOLDER = "/tmp/uploads"
+    LOG_FILE = "/tmp/alco_system.log"
+    print(f"Vercel detected. Using upload folder: {UPLOAD_FOLDER}")
+else:
+    LOG_FILE = os.path.join(os.path.dirname(__file__), "alco_system.log")
+
 if not UPLOAD_FOLDER:
     UPLOAD_FOLDER = os.path.join(_BASE_DIR, "static", "uploads")
-elif not os.path.isabs(UPLOAD_FOLDER):
+elif not os.path.isabs(UPLOAD_FOLDER) and not os.environ.get("VERCEL"):
     UPLOAD_FOLDER = os.path.join(_BASE_DIR, UPLOAD_FOLDER)
 
 os.makedirs(UPLOAD_FOLDER, exist_ok=True)
@@ -45,7 +54,7 @@ logging.basicConfig(
     level=logging.INFO,
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
     handlers=[
-        logging.FileHandler(os.path.join(os.path.dirname(__file__), "alco_system.log")),
+        logging.FileHandler(LOG_FILE),
         logging.StreamHandler()
     ]
 )
