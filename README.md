@@ -32,5 +32,16 @@
 - `security.py`: DPDP compliance and encryption layer.
 - `database.py`: Optimized SQLite storage and analytics.
 
+## 🚀 Deployment
+
+### Vercel (Recommended)
+This project is pre-configured for Vercel deployment using the included `vercel.json`.
+1. Push your code to GitHub.
+2. Link your repository to Vercel.
+3. Ensure you set the following Environment Variables in Vercel:
+   - `GEMINI_API_KEY`: Your Google AI Studio API key.
+   - `REVIEWER_TOKEN`: A secure token for administrative access.
+   - `ALCO_DEPLOY_MODE`: `cloud`
+
 ---
 *Created for Judicial Demonstration and Production-Grade Legal Compliance.*
